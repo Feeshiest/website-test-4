@@ -1,5 +1,5 @@
 This is my personal portfolio. This project showcases my work through an interactive github deployment.
-*Please not that the original site had encountered a last minute github pages upload error, and I was forced to create a new repository for this.*
+*Please note that the original site had encountered a last minute github pages upload error, and I was forced to create a new repository for this.*
 
 #Development Information
 - Frontend: HTML and CSS
